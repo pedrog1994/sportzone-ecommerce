@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito - SportZone Bogotá</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="imagen/png" href="./imagenes/favicon.png">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">SportZone Bogotá</div>
+        <a href="index.html">← Volver a la tienda</a>
+    </header>
+
+    <section class="carrito-page">
+
+        <div class="resumen">
+            <div id="carritoContenido"></div>
+
+            <h3>Resumen de Compra</h3>
+            <p>Subtotal: $<span id="subtotal"></span></p>
+            <p>IVA (19%): $<span id="iva"></span></p>
+            <h3>Total Final: $<span id="totalFinal"></span></h3>
+        </div>
+
+        <div class="cliente-form">
+            <h3>Datos del Cliente</h3>
+
+            <input type="text" id="nombreCliente" placeholder="Nombre completo">
+            <input type="email" id="emailCliente" placeholder="Correo electrónico">
+            <input type="text" id="direccionCliente" placeholder="Dirección de envío">
+        </div>
+
+        <div class="pago">
+            <h3>Pago</h3>
+            <input type="text" id="numeroTarjeta" placeholder="Número de tarjeta">
+            <input type="text" id="fechaTarjeta" placeholder="MM/AA">
+            <input type="text" id="cvvTarjeta" placeholder="CVV">
+
+            <button onclick="procesarPago()">Pagar Ahora</button>
+        </div>
+
+
+    </section>
+
+    <script src="carrito.js"></script>
+</body>
+
+</html>

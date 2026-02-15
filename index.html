@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportZone Bogotá</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="imagen/png" href="./imagenes/favicon.png">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">SportZone Bogotá</div>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#" onclick="navegar('productos')">Productos</a>
+            <a href="#contacto">Contacto</a>
+            <div class="carrito" id="iconoCarrito" onclick="toggleCarrito()">
+                <a href="carrito.html">🛒 <span id="contadorCarrito">0</span></a>
+            </div>
+
+
+            <div id="carritoPanel" class="carrito-panel">
+                <h3>Tu carrito</h3>
+                <ul id="listaCarrito"></ul>
+                <p><strong>Total: $<span id="totalCarrito">0</span></strong></p>
+            </div>
+
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Rendimiento sin límites</h1>
+        <p>Equípate como un profesional</p>
+        <button>Ver Productos</button>
+    </section>
+
+    <section id="productos" class="productos">
+        <h2>Nuestros Productos</h2>
+        <div id="listaProductos" class="grid-productos"></div>
+    </section>
+
+
+    <!-- Seccion de Deporte -->
+    <section id="deportes" class="deportes">
+        <h2>Explora por Deporte</h2>
+
+        <div class="grid-deportes">
+
+            <div class="deporte-card">
+                <img src="./imagenes/basquet.jpg" alt="Basquet">
+                <h3>Basket</h3>
+            </div>
+
+            <div class="deporte-card">
+                <img src="./imagenes/futbol.jpg" alt="Futbol">
+                <h3>Fútbol</h3>
+            </div>
+
+            <div class="deporte-card">
+                <img src="./imagenes/yoga.jpg" alt="Yoga">
+                <h3>Yoga</h3>
+            </div>
+
+            <div class="deporte-card">
+                <img src="./imagenes/natacion.jpg" alt="Natacion">
+                <h3>Natación</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+        <h2>Contáctanos</h2>
+        <p>Envíanos un mensaje por WhatsApp</p>
+        <a href="#" class="btn-whatsapp">WhatsApp</a>
+    </section>
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
